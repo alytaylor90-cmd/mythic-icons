@@ -6,7 +6,15 @@
 @import url("./mythic-icons-data-06.css");
 @import url("./mythic-icons-data-07.css");
 @import url("./mythic-icons-data-08.css");
-/* Mythic Icons v1.0 */
+@import url("./mythic-icons-data-09.css");
+@import url("./mythic-icons-data-10.css");
+@import url("./mythic-icons-data-11.css");
+@import url("./mythic-icons-data-12.css");
+@import url("./mythic-icons-data-13.css");
+@import url("./mythic-icons-data-14.css");
+@import url("./mythic-icons-data-15.css");
+@import url("./mythic-icons-data-16.css");
+/* Mythic Icons v2.0 */
 .mi{display:inline-block;width:1em;height:1em;flex:none;vertical-align:-.125em;font-size:inherit;background:currentColor;-webkit-mask:var(--mi-image) center / contain no-repeat;mask:var(--mi-image) center / contain no-repeat;transform:rotate(var(--mi-rotation,0deg)) scale(var(--mi-x,1),var(--mi-y,1));}
 .mi-lg{font-size:1.333em}.mi-sm{font-size:.875em}.mi-xs{font-size:.75em}.mi-fw{width:1.25em}
 .mi-flip-horizontal{--mi-x:-1}.mi-flip-vertical{--mi-y:-1}.mi-rotate-90{--mi-rotation:90deg}.mi-rotate-180{--mi-rotation:180deg}.mi-rotate-270{--mi-rotation:270deg}
